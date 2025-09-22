@@ -1,0 +1,30 @@
+{
+  "name": "elevatus-cypress-automation",
+  "version": "1.0.0",
+  "description": "Cypress automation suite for Elevatus platform - candidate registration, job application, and Jed Portal verification",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:demo": "cypress run --spec 'cypress/e2e/demo-spec.cy.js' --headed --browser chrome",
+    "test:jedportal": "cypress run --spec 'cypress/e2e/JedPortal.cy.js' --headed --browser chrome",
+    "cypress:open": "cypress open"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "elevatus",
+    "job-application",
+    "candidate-registration"
+  ],
+  "author": "Elevatus Automation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^12.17.2",
+    "mailosaur": "^8.0.0"
+  },
+  "dependencies": {
+    "mailosaur": "^8.0.0"
+  }
+}
